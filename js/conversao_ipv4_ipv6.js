@@ -30,9 +30,9 @@ function converterIPv4() {
         mascaraDecimal.push(parseInt(bits.substring(i, i + 8), 2));
 
     resultado.innerHTML = `
-        <strong>Binário:</strong><br>${binario}<br><br>
+        <br><strong>Binário:</strong><br>${binario}<br><br>
         <strong>Classe:</strong> ${classe}<br><br>
-        <strong>Máscara:</strong> ${mascaraDecimal.join(".")} (/${mascara})
+        <strong>Máscara:</strong> ${mascaraDecimal.join(".")} (/${mascara})<br><br>
     `;
 }
 
@@ -62,9 +62,9 @@ function converterIPv6() {
     }
 
     resultado.innerHTML = `
-        <strong>Binário:</strong><br>${binario}<br><br>
+        <br><strong>Binário:</strong><br>${binario}<br><br>
         <strong>Máscara:</strong> /${mascara}<br><br>
         <strong>Máscara hexadecimal:</strong><br>${mascaraHexadecimal.join(":")}<br><br>
-        <strong>Máscara binária:</strong><br>${mascaraBinaria.join(":")}
+        <strong>Máscara binária:</strong><br>${mascaraBinaria.join(":")}<br><br>
     `;
 }
