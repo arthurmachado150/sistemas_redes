@@ -300,6 +300,29 @@ button{
     overflow-wrap: anywhere;
     word-break: break-all;
 }
+.ip-campos, .ipv6-campos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+.ip-campos input {
+    width: 20%;
+    text-align: center;
+}
+
+.ipv6-campos input {
+    width: 20%;
+    text-align: center;
+}
+
+.resultado {
+    overflow-wrap: anywhere;
+    text-align: center;
+}
+
 
 /* 2.7 TABELAS */
 table {
