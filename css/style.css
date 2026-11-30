@@ -14,8 +14,6 @@
 
 html,
 body {
-    width: 100%;
-    max-width: 100%;
     overflow-x: hidden;
 }
 
@@ -45,7 +43,6 @@ header {
 
 header h1 {
     font-size: 1.8rem;
-    color: #FFFFFF;
     white-space: nowrap;
 }
 
@@ -62,7 +59,6 @@ nav {
     display: none; /* Oculto no PC */
     font-size: 2.2rem;
     cursor: pointer;
-    color: #FFFFFF;
     user-select: none;
 }
 
@@ -98,9 +94,6 @@ main {
     max-width: 1100px;
     margin: 30px auto;
     padding: 0 20px;
-    background: transparent;
-    border: none;
-    box-shadow: none;
     flex: 1;
 }
 
@@ -184,8 +177,6 @@ section,
 /* 2.5 LISTAS DENTRO DAS SEÇÕES */
 section ul,
 section ol {
-    width: 100%;
-    min-width: 0;
     padding-left: 1.5rem;
     margin-top: 0.5rem;
     margin-bottom: 1rem;
@@ -202,11 +193,14 @@ section ol ol {
 }
 
 section li {
-    max-width: 100%;
-    min-width: 0;
+    padding-bottom: 10px;
     padding-left: 0.15rem;
     margin-bottom: 0.4rem;
     overflow-wrap: anywhere;
+}
+
+section p {
+    padding-bottom: 15px;
 }
 
 section li:last-child {
@@ -241,65 +235,51 @@ h4 {
     border-bottom: 2px solid #00718d;
 }
 
-select, input, button, .resultado{
-    
+/* 2.7 FORMULÁRIOS E CONVERSORES */
+select, input, button, .resultado {
     border-radius: 6px;
-    padding-bottom: 5px;
-    margin-bottom: 15px;
-    margin-top: 15;
+    margin: 15px auto;
     font-size: 16px;
     font-weight: bold;
     color: #000000;
     background-color: #ffffff;
-    transition: 0.3s ease, 0.3s ease;
-    margin-bottom: 15px;
     text-align: center;
     display: block;
-    margin-left: auto;
-    margin-right: auto;
 }
 
-select{
+select, input {
     padding: 10px 12px;
     border: 1px solid #82c0b1;
     border-bottom: 5px solid #82c0b1;
 }
 
-option{
+option {
     font-size: 16px;
     font-weight: bold;
     color: #134937;
     background-color: #aeeede;
     text-align: center;
-    display: block;
-    margin-left: auto;
-    margin-right: auto;
 }
 
-input{
-    padding: 10px 12px;
-    border: 1px solid #6ab0cc;
-    border-bottom: 5px solid #6ab0cc;
-    transition: 0.3s ease, 0.3s ease;
+input {
+    border-color: #6ab0cc;
+    transition: 0.3s ease;
 }
 
-button{
+button {
     padding: 10px 20px;
     border: 1px solid #5789e6;
     border-bottom: 5px solid #5789e6;
-    transition: #a58dd1 0.3s ease, #8d97d1 0.3s ease;
-    margin-bottom: 15px;
+    cursor: pointer;
 }
 
 .resultado {
-    padding: 10px 50px;
-    max-width: 100%;
+    padding: 10px;
     border: 1px solid #82c0b1;
     border-bottom: 5px solid #82c0b1;
-    white-space: normal;
     overflow-wrap: anywhere;
-    word-break: break-all;
 }
+
 .ip-campos, .ipv6-campos {
     display: flex;
     flex-wrap: wrap;
@@ -308,28 +288,16 @@ button{
     gap: 5px;
 }
 
-.ip-campos input {
+.ip-campos input, .ipv6-campos input {
     width: 20%;
-    text-align: center;
-}
-
-.ipv6-campos input {
-    width: 20%;
-    text-align: center;
-}
-
-.resultado {
-    overflow-wrap: anywhere;
-    text-align: center;
 }
 
 
-/* 2.7 TABELAS */
+/* 2.8 TABELAS */
 table {
     width: 100%;
     border-collapse: collapse;
     border: 2px solid #082838;
-    font-family: Arial, sans-serif;
     font-size: 18px;
     color: #334155;
     background: #ffffff;
@@ -342,7 +310,6 @@ th, td {
     vertical-align: middle;
     line-height: 1.5;
     overflow-wrap: anywhere;
-    word-break: normal;
 }
 
 th {
@@ -360,7 +327,7 @@ tbody tr:hover {
     background: #f1f5f9;
 }
 
-/* 2.8 IMAGENS, VÍDEOS E LOGOTIPO */
+/* 2.9 IMAGENS, VÍDEOS E LOGOTIPO */
 .imagem_tres,
 video {
     max-width: 100%;
@@ -375,7 +342,6 @@ video {
 }
 
 video {
-    width: auto;
     margin: 15px 0;
 }
 
@@ -384,11 +350,10 @@ video {
     height: auto;
     border-radius: 15px;
     display: block;
-    margin: 0;
     border: #c06f13 3px solid;
 }
 
-/* 2.9 LINKS E RODAPÉ */
+/* 2.10 LINKS E RODAPÉ */
 a {
     font-size: 0.80rem;
     font-weight: bold;
@@ -407,14 +372,6 @@ footer {
 
 /* 3.1 AJUSTES COMUNS EM TELAS ATÉ 1024PX */
 @media (max-width: 1024px) {
-    section,
-    .section_diferente,
-    .section-h2,
-    .section-h3,
-    .section-h4 {
-        min-width: 0;
-    }
-
     .cards-grid {
         gap: 15px;
     }
@@ -555,7 +512,7 @@ footer {
         padding: 20px 18px;
     }
 
-    img, video {
+    img {
         max-width: 100%;
         height: auto;
     }
@@ -617,8 +574,6 @@ footer {
     .section-h2,
     .section-h3,
     .section-h4 {
-        width: 100%;
-        max-width: 100%;
         padding: 20px 12px;
         margin-bottom: 20px;
         border-radius: 8px;
@@ -644,7 +599,7 @@ footer {
         margin-bottom: 0.35rem;
     }
 
-    img, video, iframe, embed, object {
+    img, iframe, embed, object {
         display: block;
         max-width: 100%;
         height: auto;
@@ -661,9 +616,6 @@ footer {
     /* A tabela mantém colunas legíveis; a rolagem fica dentro dela */
     table {
         display: block;
-        width: 100%;
-        min-width: 0;
-        max-width: 100%;
         overflow-x: auto;
         overflow-y: hidden;
         font-size: 14px;
@@ -674,7 +626,6 @@ footer {
         padding: 8px 10px;
         line-height: 1.45;
         overflow-wrap: normal;
-        word-break: normal;
     }
 
     /* Impede que palavras longas criem largura fora do cartão */
