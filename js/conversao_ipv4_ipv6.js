@@ -31,8 +31,8 @@ function converterIPv4() {
 
     resultado.innerHTML = `
         <strong>Binário:</strong><br>${binario}<br><br>
-        <strong>Classe:</strong> ${classe}<br>
-        <strong>Máscara:</strong> ${mascaraDecimal.join(".")} /${mascara}
+        <strong>Classe:</strong> ${classe}<br><br>
+        <strong>Máscara:</strong> ${mascaraDecimal.join(".")} (/${mascara})
     `;
 }
 
@@ -52,14 +52,19 @@ function converterIPv6() {
 
     let binario = ip.map(n => parseInt(n, 16).toString(2).padStart(16, "0")).join(":");
     let bits = "1".repeat(mascara) + "0".repeat(128 - mascara);
-    let mascaraBinaria = [];
+    let mascaraBinaria = [], mascaraHexadecimal = [];
 
-    for (let i = 0; i < 128; i += 16)
-        mascaraBinaria.push(bits.substring(i, i + 16));
+    for (let i = 0; i < 128; i += 16) {
+        let grupo = bits.substring(i, i + 16);
+
+        mascaraBinaria.push(grupo);
+        mascaraHexadecimal.push(parseInt(grupo, 2).toString(16).padStart(4, "0").toUpperCase());
+    }
 
     resultado.innerHTML = `
         <strong>Binário:</strong><br>${binario}<br><br>
-        <strong>Máscara:</strong> /${mascara}<br>
+        <strong>Máscara:</strong> /${mascara}<br><br>
+        <strong>Máscara hexadecimal:</strong><br>${mascaraHexadecimal.join(":")}<br><br>
         <strong>Máscara binária:</strong><br>${mascaraBinaria.join(":")}
     `;
 }
