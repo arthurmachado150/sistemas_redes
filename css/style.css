@@ -1,8 +1,8 @@
 :root {
-    --azul-senai: #008d36;
-    --azul-escuro: #006644;
-    --laranja-senai: #f34b21;
-    --laranja-escuro: #b82613;
+    --verde-claro: #008d36;
+    --verde-escuro: #006644;
+    --laranja-forte: #f34b21;
+    --vermelho-meio-escuro: #b82613;
 }
 
 /* 1. RESET E CONFIGURAÇÕES GERAIS */
@@ -30,13 +30,13 @@ body {
 /* 2. ESTRUTURA BASE */
 /* 2.1 CABEÇALHO E NAVEGAÇÃO (desktop) */
 header {
-    background-color: var(--azul-senai);
+    background-color: var(--verde-claro);
     color: white;
     padding: 15px 40px;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    border-bottom: var(--azul-escuro) 5px solid;
+    border-bottom: var(--verde-escuro) 5px solid;
     position: relative;
     z-index: 1000;
 }
@@ -73,10 +73,10 @@ nav {
 .menu-links a {
     text-decoration: none;
     color: #FFFFFF;
-    background-color: var(--laranja-senai);
+    background-color: var(--laranja-forte);
     padding: 10px 16px;
     border-radius: 8px;
-    border: var(--laranja-escuro) 3px solid;
+    border: var(--vermelho-meio-escuro) 3px solid;
     font-weight: bold;
     font-size: 0.9rem;
     white-space: nowrap;
@@ -85,7 +85,7 @@ nav {
 }
 
 .menu-links a:hover, .menu-links a:active {
-    background-color: var(--laranja-escuro);
+    background-color: var(--vermelho-meio-escuro);
     transform: scale(0.95);
 }
 
@@ -120,13 +120,13 @@ section,
 .section-h2 {
     background-color: #FFFFFF;
     margin-bottom: 40px;
-    border: 2px solid var(--azul-senai);
+    border: 2px solid var(--verde-claro);
 }
 
 .section_diferente,
 .section-h3 {
     background-color: #ebedee;
-    border: 2px solid var(--azul-senai);
+    border: 2px solid var(--verde-claro);
 }
 
 .section-h4 {
@@ -148,7 +148,7 @@ section,
 
 .card-item {
     background-color: #FFFFFF;
-    border: 2px solid var(--azul-senai);
+    border: 2px solid var(--verde-claro);
     border-radius: 10px;
     padding: 20px;
     text-decoration: none;
@@ -158,7 +158,7 @@ section,
 }
 
 .card-item h2 {
-    color: var(--laranja-senai);
+    color: var(--laranja-forte);
     font-size: 1.2rem;
     border-bottom: none;
     margin-bottom: 5px;
@@ -171,7 +171,7 @@ section,
 
 .card-item:hover {
     transform: translateY(-3px);
-    border-color: var(--laranja-senai);
+    border-color: var(--laranja-forte);
 }
 
 /* 2.5 LISTAS DENTRO DAS SEÇÕES */
@@ -221,8 +221,8 @@ h4 {
 }
 
 h2 {
-    color: var(--laranja-senai);
-    border-bottom: 3px solid var(--laranja-escuro);
+    color: var(--laranja-forte);
+    border-bottom: 3px solid var(--vermelho-meio-escuro);
 }
 
 h3 {
@@ -334,7 +334,7 @@ video {
     height: auto;
     display: block;
     border-radius: 8px;
-    border: var(--azul-senai) 3px solid;
+    border: var(--verde-claro) 3px solid;
 }
 
 .imagem_tres {
@@ -361,7 +361,7 @@ a {
 }
 
 footer {
-    background-color: var(--azul-escuro);
+    background-color: var(--verde-escuro);
     color: white;
     text-align: center;
     padding: 20px;
@@ -385,8 +385,8 @@ footer {
         top: 100%;
         left: 0;
         width: 100%;
-        background-color: var(--azul-senai);
-        border-bottom: var(--azul-escuro) 5px solid;
+        background-color: var(--verde-claro);
+        border-bottom: var(--verde-escuro) 5px solid;
         flex-direction: column;
         gap: 0;
         opacity: 0;
