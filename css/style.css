@@ -14,7 +14,7 @@
 
 html,
 body {
-    overflow-x: hidden;
+    overflow-x: clip;
 }
 
 body {
@@ -37,7 +37,8 @@ header {
     justify-content: space-between;
     align-items: center;
     border-bottom: var(--verde-escuro) 5px solid;
-    position: relative;
+    position: sticky;
+    top: 0;
     z-index: 1000;
 }
 
@@ -301,6 +302,7 @@ table {
     font-size: 18px;
     color: #334155;
     background: #ffffff;
+    margin-bottom: 15px;
 }
 
 th, td {
@@ -309,7 +311,9 @@ th, td {
     text-align: left;
     vertical-align: middle;
     line-height: 1.5;
-    overflow-wrap: anywhere;
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: none;
 }
 
 th {
@@ -374,6 +378,24 @@ footer {
 @media (max-width: 1024px) {
     .cards-grid {
         gap: 15px;
+    }
+
+    table {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        overflow-x: auto;
+        overflow-y: hidden;
+        font-size: 14px;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    th,
+    td {
+        min-width: 120px;
+        padding: 8px 10px;
+        line-height: 1.45;
+        white-space: normal;
     }
 
     .menu-icon {
@@ -527,6 +549,8 @@ footer {
     header {
         padding: 12px 14px;
         gap: 10px;
+        width: 100%;
+        max-width: 100%;
     }
 
     header h1 {
@@ -555,6 +579,8 @@ footer {
     }
 
     main {
+        width: 100%;
+        max-width: 100%;
         padding: 0 10px;
         margin: 15px auto;
     }
@@ -574,6 +600,9 @@ footer {
     .section-h2,
     .section-h3,
     .section-h4 {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
         padding: 20px 12px;
         margin-bottom: 20px;
         border-radius: 8px;
@@ -611,21 +640,6 @@ footer {
     .section_diferente *:not(table):not(thead):not(tbody):not(tr):not(th):not(td) {
         min-width: 0;
         max-width: 100%;
-    }
-
-    /* A tabela mantém colunas legíveis; a rolagem fica dentro dela */
-    table {
-        display: block;
-        overflow-x: auto;
-        overflow-y: hidden;
-        font-size: 14px;
-    }
-
-    th, td {
-        min-width: 95px;
-        padding: 8px 10px;
-        line-height: 1.45;
-        overflow-wrap: normal;
     }
 
     /* Impede que palavras longas criem largura fora do cartão */
